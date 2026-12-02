@@ -1,0 +1,595 @@
+/* ========================================
+   BELLA VISTA RESTAURANT
+   Main Stylesheet
+======================================== */
+
+
+/* ========================================
+   1. RESET & GLOBAL STYLES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fff8f0;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Playfair Display", serif;
+}
+
+
+/* ========================================
+   2. HEADER & NAVIGATION
+======================================== */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 25px 0;
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #d4af37;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+.nav-button {
+    background-color: #d4af37;
+    color: #ffffff;
+    padding: 12px 22px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #ffffff;
+    color: #3e2723;
+}
+
+
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: #ffffff;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.62);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 90%;
+    max-width: 850px;
+
+    padding-top: 80px;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #d4af37;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 1.05;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #d4af37;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 0 auto 35px;
+
+    font-size: 16px;
+    font-weight: 300;
+    color: #f5f5f5;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+
+/* ========================================
+   4. BUTTONS
+======================================== */
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #d4af37;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+    color: #3e2723;
+}
+
+.btn-secondary {
+    border: 1px solid #ffffff;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #ffffff;
+    color: #3e2723;
+}
+
+
+/* ========================================
+   5. INTRODUCTION SECTION
+======================================== */
+
+.intro {
+    padding: 120px 20px;
+    background-color: #fff8f0;
+    text-align: center;
+}
+
+.intro-content {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.intro h2,
+.section-heading h2,
+.reservation-cta h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    color: #3e2723;
+    margin-bottom: 25px;
+}
+
+.intro h2 span,
+.section-heading h2 span,
+.reservation-cta h2 span {
+    color: #d4af37;
+}
+
+.intro-content > p:not(.section-subtitle) {
+    color: #666666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    color: #3e2723;
+    font-weight: 600;
+    border-bottom: 1px solid #d4af37;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.text-link:hover {
+    color: #d4af37;
+}
+
+
+/* ========================================
+   6. FEATURED DISHES
+======================================== */
+
+.featured-dishes {
+    padding: 110px 5%;
+    background-color: #ffffff;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.section-heading > p:last-child {
+    color: #777777;
+    font-size: 15px;
+}
+
+.dish-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.dish-card {
+    background-color: #fff8f0;
+    overflow: hidden;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.dish-image {
+    height: 280px;
+    overflow: hidden;
+}
+
+.dish-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.5s ease;
+}
+
+.dish-card:hover .dish-image img {
+    transform: scale(1.06);
+}
+
+.dish-info {
+    padding: 25px;
+}
+
+.dish-info h3 {
+    font-size: 25px;
+    color: #3e2723;
+    margin-bottom: 10px;
+}
+
+.dish-info p {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #d4af37;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.center-button {
+    text-align: center;
+    margin-top: 50px;
+}
+
+
+/* ========================================
+   7. RESERVATION CTA
+======================================== */
+
+.reservation-cta {
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background-image:
+        linear-gradient(
+            rgba(62, 39, 35, 0.82),
+            rgba(62, 39, 35, 0.82)
+        ),
+        url("../images/reservation.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    color: #ffffff;
+}
+
+.cta-content {
+    max-width: 700px;
+}
+
+.reservation-cta h2 {
+    color: #ffffff;
+}
+
+.reservation-cta p:not(.section-subtitle) {
+    color: #eeeeee;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+
+/* ========================================
+   8. FOOTER
+======================================== */
+
+.footer {
+    background-color: #1f1715;
+    color: #ffffff;
+    padding: 70px 5% 25px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 60px;
+
+    padding-bottom: 50px;
+}
+
+.footer-brand .logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.footer-brand p {
+    max-width: 300px;
+    color: #bdbdbd;
+    font-size: 14px;
+}
+
+.footer h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #bdbdbd;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #d4af37;
+}
+
+.footer-contact p {
+    color: #bdbdbd;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    color: #888888;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   9. RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .dish-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero-content {
+        padding-top: 120px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .dish-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .navbar {
+        width: 94%;
+    }
+
+    .nav-links {
+        gap: 8px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 220px;
+    }
+
+    .intro,
+    .featured-dishes {
+        padding-top: 80px;
+        padding-bottom: 80px;
+    }
+}
